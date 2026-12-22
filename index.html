@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Twizzle Town</title>
+<!-- Root URL now serves Study 2 (in study2/). Study 1 remains playable
+     at study1.html. Query params from CHS (?pid=...&child=...) are
+     forwarded by the script below; the meta tag is a no-JS fallback. -->
+<script>
+  location.replace('study2/' + location.search + location.hash);
+</script>
+<meta http-equiv="refresh" content="0; url=study2/">
+</head>
+<body>
+<p style="font-family:sans-serif;text-align:center;margin-top:3em;">
+  Loading the game&hellip;
+  <a href="study2/">Tap here if it doesn't start.</a>
+</p>
+</body>
+</html>

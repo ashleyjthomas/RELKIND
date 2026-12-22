@@ -1,0 +1,21 @@
+# PUBLIC repo: game code and stimuli only. Never commit participant data.
+# All data (and anything with names, birthdates, CHS IDs, ages, consent notes)
+# lives outside this repo in relationships_kind/RELKIND_private_data/.
+*.csv
+*.tsv
+*.xlsx
+*.xls
+*.json
+*.rds
+*.RData
+.Rhistory
+*.zip
+*.aifc
+scripts/
+data/
+writing/
+**/tmp/
+**/old_audio_pre_reword/
+__pycache__/
+.DS_Store
+CLAUDE.md
