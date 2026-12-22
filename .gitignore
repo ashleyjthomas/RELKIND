@@ -19,3 +19,7 @@ writing/
 __pycache__/
 .DS_Store
 CLAUDE.md
+
+# Preregistrations live on OSF (embargoed); do not publish copies here
+preregistration*
+**/preregistration*
